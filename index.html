@@ -416,7 +416,7 @@ $("pfile").addEventListener("change",async e=>{
   const firstNew=$("track").querySelector(".pol");if(firstNew){burst(innerWidth/2,innerHeight/2,50)}
 });
 const pick=i=>{target=i;$("pfile").click()};
-$("addp").onclick=()=>pick(-1);
+//$("addp").onclick=()=>pick(-1);
 $("track").addEventListener("click",e=>{
   const rm=e.target.closest("[data-rm]");
   if(rm){const i=+rm.dataset.rm;ph[i]=i<Math.max(6,PHOTOS.length)?{src:PHOTOS[i]||null,cap:CAPS[i]||"",user:false}:null;ph=ph.filter(Boolean);renderPh();savePh();return}
